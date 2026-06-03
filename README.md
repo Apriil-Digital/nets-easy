@@ -1,7 +1,6 @@
-# Nets Easy PHP bindings
+# apriil/nets-easy
 
-[![CircleCI](https://circleci.com/gh/apility/nets-easy-php.svg?style=shield&circle-token=d878cbbe3e98c96ba07f7baaec7cf7fd11bd2399)](https://circleci.com/gh/apility/nets-easy-php)
-[![License](https://img.shields.io/badge/license-MIT-brightgreen)](https://github.com/apility/nets-easy-php/blob/master/LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-brightgreen)](https://github.com/Apriil-Digital/nets-easy/blob/master/LICENSE)
 
 The NETS Easy PHP library provides convenient access to the NETS Easy API from
 applications written in the PHP language. It includes a pre-defined set of
@@ -17,7 +16,7 @@ PHP 8.4 and later. Requires Laravel 13 (`illuminate/support ^13.0`).
 You can install the bindings via [Composer](http://getcomposer.org/). Run the following command:
 
 ```bash
-composer require apility/nets-easy
+composer require apriil/nets-easy
 ```
 
 To use the bindings, use Composer's [autoload](https://getcomposer.org/doc/01-basic-usage.md#autoloading):
