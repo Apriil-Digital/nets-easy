@@ -10,7 +10,7 @@ responses.
 
 ## Requirements
 
-PHP 7.3.0 and later.
+PHP 8.4 and later. Requires Laravel 13 (`illuminate/support ^13.0`).
 
 ## Composer
 
